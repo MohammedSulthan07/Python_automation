@@ -11,7 +11,7 @@ conn = psycopg2.connect(
     host="localhost",
     database="activity_db",
     user="postgres",
-    password="45510"
+    password="*****"
 )
 
 query = "SELECT date, activity, duration FROM activities;"
@@ -73,9 +73,9 @@ with open("reports/summary_report.txt", "w") as f:
 print("✅ V5 Reports generated successfully!")
 
 # ========== EMAIL AUTOMATION ==========
-EMAIL_ADDRESS = "msul0713925@gmail.com"
-EMAIL_PASSWORD = "mczz stdt cize ktbt"
-RECIPIENT = "msulthan139@gmail.com"
+EMAIL_ADDRESS = "msul0******@gmail.com"
+EMAIL_PASSWORD = "**** **** **** ****"
+RECIPIENT = "***********@gmail.com"
 
 msg = EmailMessage()
 msg["Subject"] = "Smart Automated Activity Report"
@@ -107,3 +107,4 @@ with smtplib.SMTP_SSL("smtp.gmail.com", 465) as smtp:
     smtp.send_message(msg)
 
 print("📧 Email sent successfully!")
+
